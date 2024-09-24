@@ -10,6 +10,7 @@ Authors
 -------
 
 J.  Hogenboom
+K.  Gouthamchand
 
 Source code
 -----------
