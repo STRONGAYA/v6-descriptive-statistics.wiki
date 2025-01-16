@@ -1,25 +1,22 @@
-How to use
-==========
+# How to use
 
-Input arguments
----------------
+## Input arguments
 
 The input arguments for the central function consist of:
 
-\- variables\_to\_describe (dict): Dictionary of variables to describe;
+\- variables_to_describe (dict): Dictionary of variables to describe;
 for categorical outliers: we assume that anything that is not in the
 inlier tuple is an outlier, and for numerical outliers the tuple should
 consist of two values, anything that is not within the range of the
-tuple is then considered an outlier. - variables\_to\_stratify (dict,
-optional): Dictionary of variables to stratify - organization\_ids
-(list, optional): A list of organisation IDs that participate in the
+tuple is then considered an outlier. - variables_to_stratify (dict,
+optional): Dictionary of variables to stratify - organization_ids (list,
+optional): A list of organisation IDs that participate in the
 collaboration and you wish to run the algorithm on.
 
-Examples of the variables\_to\_describe dictionary and the
-variables\_to\_stratify dictionary are shown below.
+Examples of the variables_to_describe dictionary and the
+variables_to_stratify dictionary are shown below.
 
-Python client example
----------------------
+## Python client example
 
 To understand the information below, you should be familiar with the
 vantage6 framework. If you are not, please read the
@@ -27,7 +24,7 @@ vantage6 framework. If you are not, please read the
 about the [Python
 client](https://docs.vantage6.ai/en/main/user/pyclient.html).
 
-``` {.python}
+``` python
 from vantage6.client import Client
 
 server = 'http://localhost'

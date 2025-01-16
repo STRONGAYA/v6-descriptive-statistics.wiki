@@ -1,12 +1,11 @@
-Validation
-==========
+# Validation
 
 The algorithm has been evaluated in a test setup in which centralised
 and de-centralised descriptive statistics were compared.
 
 This evaluation can be replicated with the following python script
 
-``` {.python}
+``` python
 import pandas as pd
 
 def calculate_statistics(file1: str, file2: str, variables_to_describe: dict):

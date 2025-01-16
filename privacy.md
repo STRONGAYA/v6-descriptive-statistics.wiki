@@ -1,8 +1,6 @@
-Privacy
-=======
+# Privacy
 
-Guards
-------
+## Guards
 
 ### Sample size threshold
 
@@ -14,8 +12,7 @@ marked in the result. This is determined in the first partial task. This
 measure is identifiable as the \'N-threshold\' in the central and
 partial functions.
 
-Data sharing
-------------
+## Data sharing
 
 The data stations share the descriptive statistics of the selected
 variables with the central aggregator, but, the statistics are not
@@ -36,8 +33,7 @@ within the specified range. - The minimum - The 25th percentile (partial
 results only) - The median (partial results only) - The 75th percentile
 (partial results only) - The maximum
 
-Vulnerabilities to known attacks
---------------------------------
+## Vulnerabilities to known attacks
 
 ### ✔ Reconstruction
 

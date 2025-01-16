@@ -1,24 +1,19 @@
-Overview
-========
+# Overview
 
-Description
------------
+## Description
 
 Vantage6 algorithm that retrieves descriptive statistics
 
-Authors
--------
+## Authors
 
 J.  Hogenboom
 K.  Gouthamchand
 
-Source code
------------
+## Source code
 
 <https://github.com/STRONGAYA/v6-descriptive-statistics>
 
-Contents
---------
+## Contents
 
 ::: {.toctree maxdepth="2" hidden=""}
 self

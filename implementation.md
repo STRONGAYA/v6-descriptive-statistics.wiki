@@ -1,11 +1,8 @@
-Implementation
-==============
+# Implementation
 
-Overview
---------
+## Overview
 
-Central
--------
+## Central
 
 The central part is responsible for the orchestration and aggregation of
 the algorithm.
@@ -26,12 +23,11 @@ from the analysis.
 Aggregates numerical statistics from a DataFrame.
 
 This function processes a DataFrame containing numerical statistics,
-aggregates specific statistics (sum, count, outliers, nan,
-sq\_dev\_sum), calculates the minimum and maximum values, and computes
-the mean and standard deviation for each variable.
+aggregates specific statistics (sum, count, outliers, nan, sq_dev_sum),
+calculates the minimum and maximum values, and computes the mean and
+standard deviation for each variable.
 
-Partials
---------
+## Partials
 
 Partials are the computations that are executed on each node. The
 partials have access to the data that is stored on the node. The
