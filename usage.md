@@ -31,7 +31,7 @@ server = 'http://localhost'
 port = 5000
 api_path = '/api'
 private_key = None
-username = 'org_1-admin'
+username = 'dev_admin'
 password = 'password'
 
 # Create connection with the vantage6 server
@@ -48,8 +48,13 @@ input_ = {
                                            'inliers': ('M', 'F', 'X')},
                                     "Age": {"datatype": "numerical",
                                             "inliers": (15, 39)}}},
-      'variables_to_stratify': None,
-      'organization_ids': ['1', '2', '3']
+      'variables_to_stratify': {"Integer variable": {"start": 10, "datatype": "int"},
+                                  "Categorical variable": {
+                                      "values": ["Category 1", "Category 3"],
+                                      "datatype": "categorical",
+                                      }
+                                  },
+      'organization_ids': [1, 2, 3]
   },
   'output_format': 'json'
 }
@@ -59,7 +64,7 @@ my_task = client.task.create(
     organizations=[1],
     name='v6-descriptive-statistics',
     description='Vantage6 algorithm that retrieves descriptive statistics ',
-    image='medicaldataworks.azurecr.io/projects/strongaya/v6-descriptive-statistics',
+    image='ghcr.io/strongaya/v6-descriptive-statistics:latest',
     input=input_,
     data_format='json'
 )
