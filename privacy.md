@@ -29,9 +29,9 @@ considered values that are not in the list of inliers.
 For numerical variables: - The mean - The standard deviation - The
 number of missing values - The number of outliers -i.e. if inliers were
 specified- in this case outliers are considered values that are not
-within the specified range. - The minimum - The 25th percentile (partial
-results only) - The median (partial results only) - The 75th percentile
-(partial results only) - The maximum
+within the specified range. - The 25th percentile (partial results
+only) - The median (partial results only) - The 75th percentile (partial
+results only)
 
 ## Vulnerabilities to known attacks
 
